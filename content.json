@@ -1,0 +1,88 @@
+{
+  "akcie": [
+    { "img": "img/promo-redken.jpg", "mobileImg": "img/promo-redken-mobile.jpg", "alt": "Redken" },
+    { "img": "img/promo-kerastase.jpg", "mobileImg": "img/promo-kerastase-mobile.jpg", "alt": "Kérastase" },
+    { "img": "img/promo-abc.jpg", "mobileImg": "img/promo-abc-mobile.jpg", "alt": "ABC" },
+    { "img": "img/promo-metaldetox.jpg", "mobileImg": null, "alt": "Metal Detox" }
+  ],
+  "portfolio": {
+    "damy": [
+      { "img": "img/svc-strih.jpg", "title": "Strih &amp; <em>styling</em>", "desc": "Umývanie, strih, fúkaná, styling." },
+      { "img": "img/svc-farbenie.jpg", "title": "<em>Farbenie</em>", "desc": "Celých vlasov aj odrastov." },
+      { "img": "img/svc-melir.jpg", "title": "<em>Melír</em>", "desc": "Základný · Balayage · Fólia." },
+      { "img": "img/svc-starostlivost.jpg", "title": "<em>Starostlivosť</em>", "desc": "Kérastase — vlasová regenerácia." }
+    ],
+    "pani": [
+      { "img": "img/svc-pani1.jpg", "title": "Strih, sušenie &amp; <em>styling</em>", "desc": "Kompletný servis na jedno sedenie." },
+      { "img": "img/svc-pani2.jpg", "title": "Strojček s <em>umytím</em>", "desc": "Rýchly, čistý strih strojčekom." },
+      { "img": "img/svc-pani3.jpg", "title": "<em>Masáž</em> vlasovej pokožky", "desc": "Uvoľňujúca masáž hlavy." }
+    ],
+    "deti": [
+      { "img": "img/deti-ilustracia.jpg", "title": "Umývanie, strih, sušenie, <em>styling</em>", "desc": "Špeciálny šampón, strih, vysušenie, styling.", "contain": true },
+      { "img": "img/deti-ilustracia.jpg", "title": "Strihanie za <em>sucha</em>", "desc": "Rýchly strih bez umývania.", "contain": true }
+    ],
+    "mesiac": [
+      { "img": "img/ucess-mesiaca-zena.jpg", "title": "<em>Mocha</em> brunette", "desc": "Hlboká, teplá čokoládovo-hnedá s jemnými melírovanými prameňmi — najžiadanejší odtieň tejto sezóny." },
+      { "img": "img/ucess-mesiaca-muz.jpg", "title": "<em>Textured</em> taper", "desc": "Postupne zúžené boky, hore dlhšie s prirodzenou textúrou — nenáročná, univerzálne lichotivá klasika." }
+    ]
+  },
+  "blog": [
+    {
+      "date": "21. 10. 2026",
+      "tag": "Starostlivosť",
+      "title": "Poškodené vlasy po lete: Ako ich pripraviť na jeseň",
+      "excerpt": "Leto síce prináša slnečné dni a dovolenky pri vode, no na vlasoch často zanecháva viditeľné následky.",
+      "url": "https://klier.sk/poskodene-vlasy-po-lete"
+    },
+    {
+      "date": "21. 10. 2026",
+      "tag": "Farbenie",
+      "title": "Ako často farbiť vlasy, aby ste im neublížili",
+      "excerpt": "Poškodenie vlasov nespôsobuje farba samotná, ale to, ako často sa na rovnaký vlas opakuje chemický proces.",
+      "url": "https://klier.sk/ako-casto-farbit-vlasy"
+    },
+    {
+      "date": "18. 9. 2026",
+      "tag": "Melír",
+      "title": "Balayage jeseň 2026: Espresso, chai a šampanské",
+      "excerpt": "Po lete plnom slnka je farba vlasov u väčšiny ľudí nerovnomerná a vyblednutá.",
+      "url": "https://klier.sk/balayage-jesen-2026--espresso--chai-a-sampanske"
+    }
+  ],
+  "branches": {
+    "Bratislava": [
+      ["Danubia Centrum", "Panónska cesta 38/A", "+421263814651"],
+      ["Polus", "Vajnorská ul. 100", "+421244441047"],
+      ["Avion Shopping Park", "Ivánska cesta 12", "+421243413525"],
+      ["OC Central", "Metodova 6", "+421238104626"],
+      ["OC Bory Mall", "Lamačská brána 6780", "+421220300008"],
+      ["Nivy Centrum", "Mlynské nivy 5A", "+421238104627"]
+    ],
+    "Banská Bystrica": [["Europa SC", "Na Troskách 25", "+421484134255"]],
+    "Košice": [["OC Galéria", "Toryská 5", "+421556421668"]],
+    "Martin": [["OC Tulip", "Pltníky 2", "+421434277137"]],
+    "Nitra": [
+      ["Centro Nitra", "Akademická 1", "+421376423976"],
+      ["OC Mlyny", "Štefánikova trieda 61", null]
+    ],
+    "Trnava": [["OC Galéria Trnava", "Veterná 40", "+421332858028"]],
+    "Piešťany": [["Aupark Piešťany", "Nitrianska 18", "+421337740230"]],
+    "Poprad": [
+      ["Supernova", "Dlhé Hony 1", "+421527730505"],
+      ["OC Forum", "nám. Sv. Egídia 124", "+421522861010"]
+    ],
+    "Prešov": [
+      ["NC Max", "Vihorlatská 2/A", "+421517700524"],
+      ["OC Novum", "Námestie legionárov 15267/1", "+421552858000"]
+    ],
+    "Trenčín": [
+      ["Supernova", "M. R. Štefánika", "+421327445908"],
+      ["NC Laugaricio", "Belá 7271", null]
+    ],
+    "Zvolen": [["Europa SC", "nám. SNP 63", "+421455370052"]],
+    "Žilina": [
+      ["OC Dubeň", "ul. Vysokoškolákov 52", "+421415650001"],
+      ["Aupark Žilina", "Veľká okružná 59A", "+421413810556"]
+    ]
+  }
+}
