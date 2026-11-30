@@ -60,23 +60,8 @@ body{color:var(--ink);font-family:"Inter",-apple-system,system-ui,sans-serif;lin
 @keyframes loadingReveal{0%{opacity:0;transform:scale(1.22)}100%{opacity:1;transform:scale(1)}}
 @keyframes shineSweep{0%{opacity:0;background-position:-60% 0}25%{opacity:1}70%{opacity:1}100%{opacity:0;background-position:160% 0}}
 @media (prefers-reduced-motion:reduce){.loading-logo{animation:none;opacity:1}.loading-logo-shine{display:none}}
-#portfolio,#banner,#akcie,#blog,#rezervacia,#preco,#sluzby,#pobocky,#join{scroll-margin-top:138px}
-.promo-bar{position:fixed;top:0;left:0;right:0;z-index:52;overflow:hidden;
-  padding:10px 16px;padding-top:calc(10px + env(safe-area-inset-top,0px));
-  background:linear-gradient(90deg,var(--navy) 0%,var(--magenta) 100%);
-  opacity:0;transform:translateY(-100%);transition:opacity .6s ease .1s,transform .6s cubic-bezier(.16,1,.3,1) .1s}
-body.loaded .promo-bar{opacity:1;transform:translateY(0)}
-.promo-bar-track{position:relative;min-height:22px}
-.promo-bar-item{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;
-  opacity:0;transform:translateY(6px);transition:opacity .5s ease,transform .5s ease;pointer-events:none}
-.promo-bar-item.on{position:relative;opacity:1;transform:none;pointer-events:auto}
-.promo-bar span{font-family:"Archivo Narrow",sans-serif;font-size:14.5px;color:#fff;line-height:1.3;text-align:center}
-.promo-bar span b{font-weight:800}
-.promo-bar a{display:inline-flex;align-items:center;font-family:"Archivo Narrow",sans-serif;font-weight:800;font-size:14px;letter-spacing:.02em;
-  color:#fff;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;flex:0 0 auto}
-.promo-bar .ico-arrow{width:12px;height:12px}
-@media(max-width:420px){.promo-bar{padding-left:12px;padding-right:12px}.promo-bar span{font-size:13px}.promo-bar a{font-size:13px}}
-header{position:fixed;top:58px;left:12px;right:12px;z-index:50;padding:14px 22px;display:flex;align-items:center;justify-content:flex-start;gap:18px;
+#portfolio,#banner,#akcie,#blog,#rezervacia,#preco,#sluzby,#pobocky,#join{scroll-margin-top:94px}
+header{position:fixed;top:14px;left:12px;right:12px;z-index:50;padding:14px 22px;display:flex;align-items:center;justify-content:flex-start;gap:18px;
   background:linear-gradient(180deg,rgba(255,255,255,.12) 0%,rgba(40,34,38,0) 14%,rgba(40,34,38,0) 100%);
   backdrop-filter:blur(10px) saturate(200%);-webkit-backdrop-filter:blur(10px) saturate(200%);
   border-radius:24px;border:1px solid rgba(255,255,255,.35);
@@ -276,7 +261,9 @@ header .logo:hover img{transform:scale(1.04)}
   header nav,header>.btn-pill{display:none}
   .nav-toggle{display:block}
   header{border-radius:16px;padding:12px 18px;gap:0}
-  .logo-group{margin-right:26px}
+  .logo-group{margin-right:auto}
+  header .logo img{height:32px}
+  .header-social{display:none}
   .header-quicklinks{display:none}
   .header-quicklinks a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 2px;margin:-6px -2px;
     color:rgba(245,241,234,.95);text-decoration:none;font-family:"Archivo Narrow",sans-serif;font-style:normal;font-size:20.5px;font-weight:700;letter-spacing:.02em;white-space:nowrap;
@@ -561,7 +548,7 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   color:var(--row-color,var(--magenta));opacity:.3;transform:translateX(-4px);transition:opacity .3s ease,transform .3s ease;flex:0 0 auto}
 .blog-row:hover .blog-row-arrow{opacity:1;transform:none}
 
-.sluzby,.pobocky,.blog{position:relative;padding:40px var(--pad) 64px;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;
+.sluzby,.pobocky,.blog{position:relative;padding:16px var(--pad) 64px;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;
   background:radial-gradient(130% 90% at 15% 0%,rgba(88,115,214,.16) 0%,rgba(88,115,214,0) 45%),var(--bg)}
 .blog-grid{display:flex;flex-direction:column;margin-top:36px}
 .join{position:relative;background:var(--bg);border-top:1px solid var(--line)}
@@ -637,8 +624,9 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .pobocky-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 4px;border-bottom:1px solid var(--line)}
 .pobocky-row b{font-family:"Archivo",sans-serif;font-weight:800;font-size:20.5px;color:#fff;display:block}
 .pobocky-row .pb-addr{font-family:"Archivo Narrow",sans-serif;font-size:17.5px;color:var(--muted);display:block;margin-top:4px}
-.pobocky-row .pb-hours{font-family:"Archivo Narrow",sans-serif;font-size:16.5px;color:rgba(245,241,234,.5);display:flex;align-items:center;gap:6px;margin-top:6px}
-.pobocky-row .pb-hours .ico-clock{width:12px;height:12px;flex:0 0 auto}
+.pobocky-row .pb-hours{font-family:"Archivo Narrow",sans-serif;font-size:16.5px;color:rgba(245,241,234,.5);display:flex;align-items:flex-start;gap:6px;margin-top:6px;line-height:1.45}
+.pobocky-row .pb-hours .ico-clock{width:12px;height:12px;flex:0 0 auto;margin-top:5px}
+.pobocky-row .pb-hours-lines{display:block}
 .pobocky-call{flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:13px 22px;border-radius:999px;
   background:var(--magenta);color:#fff;text-decoration:none;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:17px;white-space:nowrap;transition:transform .2s ease}
 .pobocky-call:active{transform:scale(.95)}
@@ -713,7 +701,7 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   <div class="newsletter-card">
     <button class="newsletter-close" id="newsletterClose" aria-label="Zavrieť">&times;</button>
     <div class="newsletter-eyebrow">Klier news</div>
-    <h3>Nenechajte si ujsť <em>žiadnu akciu.</em></h3>
+    <h3>Nenechajte si ujsť žiadnu akciu.</h3>
     <p>Prihláste sa a buďte medzi prvými, kto sa dozvie o nových akciách a termínoch.</p>
     <form id="newsletterForm">
       <input type="email" id="newsletterEmail" placeholder="Váš e-mail" required autocomplete="email">
@@ -730,18 +718,6 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   <div class="loading-logo-wrap">
     <img src="img/logo.png" alt="Klier" class="loading-logo">
     <div class="loading-logo-shine"></div>
-  </div>
-</div>
-<div class="promo-bar" id="promoBar">
-  <div class="promo-bar-track" id="promoBarTrack">
-    <div class="promo-bar-item on" data-i="0">
-      <span><b>Masáž vlasovej pokožky len za 3 €</b> — akcia pre pánov, november–december.</span>
-      <a href="#akcie" data-i="0">Zistiť viac<span class="ico-arrow"></span></a>
-    </div>
-    <div class="promo-bar-item" data-i="1">
-      <span><b>Vianočné balíčky plné darčekov</b> — Redken, Kérastase aj ABC.</span>
-      <a href="#akcie" data-i="1">Zistiť viac<span class="ico-arrow"></span></a>
-    </div>
   </div>
 </div>
 <header>
@@ -1434,7 +1410,7 @@ function initSluzby(portfolio){
 function initPobocky(branches){
   const cityWrap=document.getElementById('qCity'),list=document.getElementById('pobockyList');
   if(!cityWrap||!list||!branches)return;
-  const cities=Object.keys(branches);
+  const cities=Object.keys(branches).sort((a,b)=>a.localeCompare(b,'sk'));
   function renderBranches(city){
     const rows=branches[city]||[];
     list.innerHTML=rows.map(([name,addr,phone,hours])=>`
@@ -1442,19 +1418,20 @@ function initPobocky(branches){
         <div>
           <b>${name}</b>
           <span class="pb-addr">${addr}</span>
-          ${hours?`<span class="pb-hours"><span class="ico-clock"></span>${hours}</span>`:''}
+          ${hours?`<span class="pb-hours"><span class="ico-clock"></span><span class="pb-hours-lines">${hours.split(',').map(h=>h.trim()).join('<br>')}</span></span>`:''}
         </div>
         ${phone?`<a class="pobocky-call" href="tel:${phone}"><span class="ico-arrow"></span>Zavolať</a>`:`<span class="pobocky-noPhone">Tel. čoskoro</span>`}
       </div>
     `).join('');
   }
-  cityWrap.innerHTML=cities.map((c,i)=>`<button class="${i===0?'on':''}" data-c="${c}">${c}</button>`).join('');
+  const defaultCity=cities.includes('Bratislava')?'Bratislava':cities[0];
+  cityWrap.innerHTML=cities.map(c=>`<button class="${c===defaultCity?'on':''}" data-c="${c}">${c}</button>`).join('');
   [...cityWrap.querySelectorAll('button')].forEach(b=>b.addEventListener('click',()=>{
     cityWrap.querySelectorAll('button').forEach(x=>x.classList.remove('on'));
     b.classList.add('on');
     renderBranches(b.dataset.c);
   }));
-  if(cities.length)renderBranches(cities[0]);
+  if(defaultCity)renderBranches(defaultCity);
 }
 
 if(new URLSearchParams(location.search).get('reset')==='1'){
@@ -1462,29 +1439,6 @@ if(new URLSearchParams(location.search).get('reset')==='1'){
 }
 initLoadingScreen();
 initAkcie();
-initPromoBar();
-
-function initPromoBar(){
-  const track=document.getElementById('promoBarTrack');
-  if(!track)return;
-  const items=[...track.querySelectorAll('.promo-bar-item')];
-  let current=0;
-  if(items.length>1){
-    setInterval(()=>{
-      items[current].classList.remove('on');
-      current=(current+1)%items.length;
-      items[current].classList.add('on');
-    },6000);
-  }
-  items.forEach(it=>{
-    const a=it.querySelector('a[data-i]');
-    if(!a)return;
-    a.addEventListener('click',()=>{
-      const i=+a.dataset.i;
-      if(window.goToAkcieCard)window.goToAkcieCard(i);
-    });
-  });
-}
 initHeaderScroll();
 initMobileNav();
 initSearch();
