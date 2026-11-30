@@ -568,9 +568,6 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .sluzby-h2-light{font-weight:400;letter-spacing:0}
 .sluzby-h2 em{font-style:normal;color:var(--magenta)}
 .pobocky-sub{font-family:"Archivo Narrow",sans-serif;font-size:19.5px;line-height:1.5;color:var(--muted);max-width:40ch;margin:14px 0 0}
-.pobocky-stats{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;
-  font-family:"Space Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--magenta)}
-.ps-dot{width:3px;height:3px;border-radius:50%;background:rgba(255,255,255,.3)}
 .pobocky-fee-note{display:flex;align-items:flex-start;gap:14px;margin:20px 0 0;padding:20px 22px;max-width:48ch;
   background:rgba(194,62,143,.14);border:1px solid rgba(194,62,143,.35);border-radius:16px}
 .pobocky-fee-note .ico-pin{width:20px;height:20px;flex:0 0 auto;margin-top:3px;color:var(--magenta)}
@@ -596,10 +593,10 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .sluzby-svc > span{font-family:"Archivo Narrow",sans-serif;font-size:16px;color:var(--muted);display:block;margin-top:3px}
 .sluzby-svc span .dot-sep{color:var(--magenta);font-weight:700}
 @media(max-width:699px){
-  .sluzby-cards{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;gap:14px;
+  .sluzby-cards{display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;gap:14px;
     margin:0 calc(-1 * var(--pad)) 24px;padding:0 var(--pad);max-width:none}
   .sluzby-cards::-webkit-scrollbar{display:none}
-  .sluzby-card-btn{flex:0 0 78%;scroll-snap-align:start;aspect-ratio:3/4.4;border-radius:22px}
+  .sluzby-card-btn{flex:0 0 78%;scroll-snap-align:center;scroll-snap-stop:always;aspect-ratio:3/4.4;border-radius:22px}
   .sluzby-card-btn b{font-size:24px;padding:0 10px 20px}
   .sluzby-svc{padding:20px 0}
   .sluzby-svc b{font-size:21px}
@@ -632,9 +629,9 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .pobocky-row .pb-hours{font-family:"Archivo Narrow",sans-serif;font-size:16.5px;color:rgba(245,241,234,.5);display:flex;align-items:flex-start;gap:8px;margin-top:6px;line-height:1.5}
 .pobocky-row .pb-hours .ico-clock{width:14px;height:14px;flex:0 0 auto;margin-top:5px}
 .pobocky-row .pb-hours-lines{display:flex;flex-direction:column}
-.pobocky-row .pb-hours-row{display:flex;gap:8px}
-.pobocky-row .pb-hours-row>span:first-child{flex:0 0 52px;font-variant-numeric:tabular-nums}
-.pobocky-row .pb-hours-row>span:last-child{font-variant-numeric:tabular-nums;color:rgba(245,241,234,.72)}
+.pobocky-row .pb-hours-row{display:flex;gap:8px;white-space:nowrap}
+.pobocky-row .pb-hours-row>span:first-child{flex:0 0 64px;font-variant-numeric:tabular-nums}
+.pobocky-row .pb-hours-row>span:last-child{font-variant-numeric:tabular-nums;color:rgba(245,241,234,.72);white-space:nowrap}
 .pobocky-call{flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:13px 22px;border-radius:999px;
   background:var(--magenta);color:#fff;text-decoration:none;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:17px;white-space:nowrap;transition:transform .2s ease}
 .pobocky-call:active{transform:scale(.95)}
@@ -845,7 +842,6 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 
 <section class="pobocky" id="pobocky">
   <div class="pobocky-head">
-    <div class="pobocky-stats">22 kaderníctiev <span class="ps-dot"></span> 170 kaderníkov <span class="ps-dot"></span> 27 rokov remesla</div>
     <h2 class="sluzby-h2">Zavolajte priamo <em>k nám.</em></h2>
     <p class="pobocky-sub">Vyberte si mesto a zavolajte do konkrétneho kaderníctva — spýtajte sa na cenu aj termín priamo tam.</p>
     <p class="pobocky-fee-note">
