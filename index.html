@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Klier — kaderníctvo, ktoré je umenie</title>
-<meta name="description" content="Klier — 26 rokov, 22 pobočiek po celom Slovensku. Každá návšteva je malé umelecké dielo. Nájdite svoj salón, objavte aktuálne akcie a rezervujte termín.">
+<meta name="description" content="Klier — 26 rokov, 22 kaderníctiev po celom Slovensku. Každá návšteva je malé umelecké dielo. Nájdite svoje kaderníctvo, objavte aktuálne akcie a rezervujte termín.">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Klier — kaderníctvo, ktoré je umenie">
-<meta property="og:description" content="26 rokov, 22 pobočiek po celom Slovensku. Každá návšteva je malé umelecké dielo.">
+<meta property="og:description" content="26 rokov, 22 kaderníctiev po celom Slovensku. Každá návšteva je malé umelecké dielo.">
 <meta property="og:image" content="img/hero-storefront.jpg">
 <meta property="og:locale" content="sk_SK">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Klier — kaderníctvo, ktoré je umenie">
-<meta name="twitter:description" content="26 rokov, 22 pobočiek po celom Slovensku. Každá návšteva je malé umelecké dielo.">
+<meta name="twitter:description" content="26 rokov, 22 kaderníctiev po celom Slovensku. Každá návšteva je malé umelecké dielo.">
 <meta name="twitter:image" content="img/hero-storefront.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300..700;1,300..700&family=Bodoni+Moda:ital,wght@0,600..800;1,400..500&family=Inter:wght@300..700&family=Space+Mono:wght@400;700&family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Archivo:wght@700..900&display=swap" rel="stylesheet">
@@ -349,12 +349,6 @@ nav a:hover{color:var(--magenta)}
 .akcie-card{background:#0d0b0c}
 .akcie-card img,.akcie-card picture{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;display:block}
 .akcie-card picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;display:block}
-.akcie-card.contain img{object-fit:contain;object-position:center center;background:var(--bg)}
-.akcie-card.fit-contain img,.akcie-card.fit-contain picture img{object-fit:contain;object-position:center center;background:var(--bg)}
-.akcie-card.contain::after{content:none}
-@media(max-width:699px){
-  .akcie-card.contain img,.akcie-card.fit-contain img,.akcie-card.fit-contain picture img{object-fit:cover}
-}
 .akcie-card::after{content:"";position:absolute;inset:0;z-index:0;
   background:linear-gradient(180deg,rgba(10,8,9,.55) 0%,rgba(10,8,9,0) 20%,rgba(10,8,9,0) 55%,rgba(10,8,9,.92) 100%)}
 .akcie-foot{position:absolute;left:var(--pad);right:var(--pad);bottom:calc(env(safe-area-inset-bottom,0px) + 70px);z-index:1;
@@ -539,7 +533,8 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .blog-meta-row{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .blog-tag{display:inline-flex;font-family:"Space Mono",monospace;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--row-color,var(--magenta));padding:3px 10px;border-radius:999px}
 .blog-dot{width:3px;height:3px;border-radius:50%;background:var(--muted)}
-.blog-date{font-family:"Space Mono",monospace;font-size:14px;letter-spacing:.04em;color:var(--muted)}
+.blog-date{font-family:"Space Mono",monospace;font-size:14px;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+@media(max-width:699px){.blog-date{font-size:12px}.blog-tag{font-size:11px;padding:3px 8px}.blog-meta-row{gap:8px}}
 .blog-row h3{font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(19px,2.6vw,25px);color:#fff;transition:color .3s ease;line-height:1.2;margin-bottom:8px}
 .blog-row:hover h3{color:var(--row-color,var(--magenta))}
 .blog-teaser{font-size:16.5px;color:var(--muted);line-height:1.5;max-width:560px;
@@ -624,9 +619,12 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .pobocky-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 4px;border-bottom:1px solid var(--line)}
 .pobocky-row b{font-family:"Archivo",sans-serif;font-weight:800;font-size:20.5px;color:#fff;display:block}
 .pobocky-row .pb-addr{font-family:"Archivo Narrow",sans-serif;font-size:17.5px;color:var(--muted);display:block;margin-top:4px}
-.pobocky-row .pb-hours{font-family:"Archivo Narrow",sans-serif;font-size:16.5px;color:rgba(245,241,234,.5);display:flex;align-items:flex-start;gap:6px;margin-top:6px;line-height:1.45}
-.pobocky-row .pb-hours .ico-clock{width:12px;height:12px;flex:0 0 auto;margin-top:5px}
-.pobocky-row .pb-hours-lines{display:block}
+.pobocky-row .pb-hours{font-family:"Archivo Narrow",sans-serif;font-size:16.5px;color:rgba(245,241,234,.5);display:flex;align-items:flex-start;gap:8px;margin-top:6px;line-height:1.5}
+.pobocky-row .pb-hours .ico-clock{width:14px;height:14px;flex:0 0 auto;margin-top:5px}
+.pobocky-row .pb-hours-lines{display:flex;flex-direction:column}
+.pobocky-row .pb-hours-row{display:flex;gap:8px}
+.pobocky-row .pb-hours-row>span:first-child{flex:0 0 52px;font-variant-numeric:tabular-nums}
+.pobocky-row .pb-hours-row>span:last-child{font-variant-numeric:tabular-nums;color:rgba(245,241,234,.72)}
 .pobocky-call{flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:13px 22px;border-radius:999px;
   background:var(--magenta);color:#fff;text-decoration:none;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:17px;white-space:nowrap;transition:transform .2s ease}
 .pobocky-call:active{transform:scale(.95)}
@@ -729,8 +727,8 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
     <a href="#" target="_blank" rel="noopener" aria-label="TikTok"><span class="ico-tiktok"></span></a>
     <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><span class="ico-facebook"></span></a>
   </div>
-  <div class="header-quicklinks"><a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a><a href="#sluzby">Služby</a><a href="#pobocky">Pobočky</a><a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a></div>
-  <nav><a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a><a href="#sluzby">Služby</a><a href="#pobocky">Pobočky</a><a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a></nav>
+  <div class="header-quicklinks"><a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a><a href="#sluzby">Služby</a><a href="#pobocky">Kaderníctva</a><a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a></div>
+  <nav><a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a><a href="#sluzby">Služby</a><a href="#pobocky">Kaderníctva</a><a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a></nav>
   <div class="header-right">
     <button class="bell-toggle" id="bellToggle" aria-label="Akcie a novinky"><span class="ico-bell"></span><span class="bell-dot"></span></button>
     <button class="search-toggle" id="searchToggle" aria-label="Hľadať"><span class="ico-search"></span><span class="ico-close"></span></button>
@@ -743,7 +741,7 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
     <a href="#akcie" class="bell-item" data-i="0"><b>Masáž vlasovej pokožky</b><span>len za 3 € — akcia pre pánov</span></a>
     <a href="#akcie" class="bell-item" data-i="1"><b>Vianočné balíčky</b><span>Redken, Kérastase aj ABC</span></a>
     <div class="bell-section-title">Dôležité info</div>
-    <div class="bell-fact"><b>22 pobočiek</b><span>po celom Slovensku</span></div>
+    <div class="bell-fact"><b>22 kaderníctiev</b><span>po celom Slovensku</span></div>
     <div class="bell-fact"><b>Bez objednania</b><span>7 dní v týždni, chodí sa rovno</span></div>
     <div class="bell-fact"><b>Objednanie vopred za 5 €</b><span>ak chcete mať istý termín</span></div>
   </div>
@@ -751,7 +749,7 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 <div class="search-panel" id="searchPanel">
   <div class="search-panel-inner">
     <span class="ico-search"></span>
-    <input type="text" id="searchInput" placeholder="Hľadať pobočku, službu, článok..." autocomplete="off">
+    <input type="text" id="searchInput" placeholder="Hľadať kaderníctvo, službu, článok..." autocomplete="off">
   </div>
   <div class="search-results" id="searchResults"></div>
 </div>
@@ -759,7 +757,7 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   <a href="#hero">Úvod</a>
   <a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a>
   <a href="#sluzby">Služby</a>
-  <a href="#pobocky">Pobočky</a>
+  <a href="#pobocky">Kaderníctva</a>
   <a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a>
   <a href="#footer">Kontakt</a>
 </div>
@@ -768,7 +766,7 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   <button data-target="hero" aria-label="Úvod"><span class="sn-label">Úvod</span></button>
   <button data-target="akcie" aria-label="Akcie"><span class="sn-label">Akcie</span></button>
   <button data-target="sluzby" aria-label="Služby"><span class="sn-label">Služby</span></button>
-  <button data-target="pobocky" aria-label="Pobočky"><span class="sn-label">Pobočky</span></button>
+  <button data-target="pobocky" aria-label="Kaderníctva"><span class="sn-label">Kaderníctva</span></button>
   <button data-target="blog" aria-label="Blog"><span class="sn-label">Blog</span></button>
   <button data-target="footer" aria-label="Kontakt"><span class="sn-label">Kontakt</span></button>
 </nav>
@@ -792,31 +790,31 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 
 <section class="akcie" id="akcie">
   <div class="akcie-track" id="akcieTrack">
-    <div class="akcie-card contain on" data-i="0">
+    <div class="akcie-card on" data-i="0">
       <picture><source media="(max-width:699px)" srcset="img/promo-masaz-panov-mobile.jpg"><img src="img/promo-masaz-panov.jpg" alt="Akcia pre pánov — masáž vlasovej pokožky za 3 €"></picture>
     </div>
-    <div class="akcie-card fit-contain" data-i="1">
+    <div class="akcie-card" data-i="1">
       <picture><source media="(max-width:699px)" srcset="img/promo-redken-mobile.jpg"><img src="img/promo-redken.jpg" alt="Redken"></picture>
       <div class="akcie-foot">
         <div class="akcie-label">Redken</div>
         <p class="akcie-desc">Profesionálna starostlivosť, <em>čo cítiť po prvom umytí</em></p>
       </div>
     </div>
-    <div class="akcie-card fit-contain" data-i="2">
+    <div class="akcie-card" data-i="2">
       <picture><source media="(max-width:699px)" srcset="img/promo-kerastase-mobile.jpg"><img src="img/promo-kerastase.jpg" alt="Kérastase"></picture>
       <div class="akcie-foot">
         <div class="akcie-label">Kérastase</div>
         <p class="akcie-desc">Luxusný rituál, nie len produkt — <em>regenerácia, akú vaše vlasy ešte nezažili</em></p>
       </div>
     </div>
-    <div class="akcie-card fit-contain" data-i="3">
+    <div class="akcie-card" data-i="3">
       <picture><source media="(max-width:699px)" srcset="img/promo-abc-mobile.jpg"><img src="img/promo-abc.jpg" alt="ABC"></picture>
       <div class="akcie-foot">
         <div class="akcie-label">ABC</div>
         <p class="akcie-desc">Čistá receptúra, žiadne kompromisy — <em>presne také, aké majú byť vianočné darčeky</em></p>
       </div>
     </div>
-    <div class="akcie-card fit-contain" data-i="4">
+    <div class="akcie-card" data-i="4">
       <picture><source media="(max-width:699px)" srcset="img/promo-metaldetox-mobile.jpg"><img src="img/promo-metaldetox.jpg" alt="Metal Detox"></picture>
       <div class="akcie-foot">
         <div class="akcie-label">Metal Detox</div>
@@ -837,14 +835,14 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 
 <section class="pobocky" id="pobocky">
   <div class="pobocky-head">
-    <div class="pobocky-stats">22 pobočiek <span class="ps-dot"></span> 170 kaderníkov <span class="ps-dot"></span> 27 rokov remesla</div>
+    <div class="pobocky-stats">22 kaderníctiev <span class="ps-dot"></span> 170 kaderníkov <span class="ps-dot"></span> 27 rokov remesla</div>
     <h2 class="sluzby-h2">Zavolajte priamo <em>k nám.</em></h2>
-    <p class="pobocky-sub">Vyberte si mesto a zavolajte na konkrétnu pobočku — spýtajte sa na cenu aj termín priamo tam.</p>
+    <p class="pobocky-sub">Vyberte si mesto a zavolajte do konkrétneho kaderníctva — spýtajte sa na cenu aj termín priamo tam.</p>
     <p class="pobocky-fee-note">
       <span class="ico-pin"></span>
       <span class="fee-note-body">
-        <b>Objednanie vopred je možné na všetkých pobočkách — <u>paušálny poplatok 5 €</u>.</b>
-        <span class="fee-note-sub">Stačí kontaktovať vybraný salón a dohodnúť si termín priamo s kaderníkom alebo kaderníčkou.</span>
+        <b>Rezervácia vopred je možná vo vybraných kaderníctvach — <u>paušálny poplatok 5 €</u>.</b>
+        <span class="fee-note-sub">Zavolajte do vybraného salónu a opýtajte sa, či je rezervácia dostupná aj u vás.</span>
       </span>
     </p>
   </div>
@@ -872,7 +870,7 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
     <div class="foot-col foot-col-about">
       <small>O Klieri</small>
       <p class="foot-about-text"><b>Kaderník je umelec, ktorého práca je vždy na očiach.</b> Veríme, že dobrý účes nezačína nožnicami, ale počúvaním — preto si pri každej návšteve najprv vypočujeme, čo si naozaj predstavujete.</p>
-      <p class="foot-about-text">Už 27 rokov spájame remeslo s pohodlím — 22 pobočiek po celom Slovensku, bez nutnosti objednania. Pracujeme s profesionálnou kozmetikou Redken, Kérastase, Schwarzkopf Professional, L'Oréal a OroExpert — pre vlasy, čo si zaslúžia tú najlepšiu starostlivosť.</p>
+      <p class="foot-about-text">Už 27 rokov spájame remeslo s pohodlím — 22 kaderníctiev po celom Slovensku, bez nutnosti objednania. Pracujeme s profesionálnou kozmetikou Redken, Kérastase, Schwarzkopf Professional, L'Oréal a OroExpert — pre vlasy, čo si zaslúžia tú najlepšiu starostlivosť.</p>
     </div>
     <div class="foot-col foot-col-contact">
       <small>Kontakt</small>
@@ -882,7 +880,7 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   </div>
   <div class="foot-bottom">
     <span>© 2026 Klier</span>
-    <span>22 pobočiek · 170 kaderníkov · bez objednania</span>
+    <span>22 kaderníctiev · 170 kaderníkov · bez objednania</span>
   </div>
 </footer>
 
@@ -960,7 +958,7 @@ function buildSearchIndex(CONTENT){
   const idx=[];
   Object.keys(CONTENT.branches||{}).forEach(city=>{
     CONTENT.branches[city].forEach(([name,addr])=>{
-      idx.push({title:`${name} — ${city}`,sub:addr,tag:'Pobočka',action:()=>{
+      idx.push({title:`${name} — ${city}`,sub:addr,tag:'Kaderníctvo',action:()=>{
         location.hash='#rezervacia';
         const btn=document.querySelector(`#qCity button[data-c="${city}"]`);
         if(btn)btn.click();
@@ -1184,10 +1182,10 @@ function initMap(branches){
     $('#qLine').textContent=qC;
     const list=branches[qC]||[];
     const n=list.length;
-    $('#qVal').innerHTML=`<span class="qcount">${n} ${n===1?'pobočka':n<5?'pobočky':'pobočiek'}</span>
+    $('#qVal').innerHTML=`<span class="qcount">${n} ${n===1?'kaderníctvo':n<5?'kaderníctvá':'kaderníctiev'}</span>
       <div class="branch-list">${list.map(([nm,a,tel])=>`<div class="branch-row">
         <a class="branch-link" href="${mapsLink(qC,nm,a)}" target="_blank" rel="noopener"><b>${nm}</b><span>${a} · trasa →</span></a>
-        <a class="branch-call" href="tel:${tel||GENERIC_TEL}" aria-label="Zavolať do pobočky ${nm}"><span class="ico-phone"></span>Zavolať</a>
+        <a class="branch-call" href="tel:${tel||GENERIC_TEL}" aria-label="Zavolať do kaderníctva ${nm}"><span class="ico-phone"></span>Zavolať</a>
       </div>`).join('')}</div>`;
     $$('.klier-map-svg .pin').forEach(p=>p.classList.toggle('on',p.dataset.c===qC));
   }
@@ -1347,16 +1345,46 @@ function initAkcie(){
   }
   restart();
   window.goToAkcieCard=i=>{go(i);restart()};
-  let startX=0,startY=0,dragging=false;
-  track.addEventListener('touchstart',e=>{startX=e.touches[0].clientX;startY=e.touches[0].clientY;dragging=true},{passive:true});
-  track.addEventListener('touchend',e=>{
+  let startX=0,startY=0,dragging=false,dx=0,axisLocked=null;
+  const trackWidth=()=>track.getBoundingClientRect().width;
+  function setDrag(curCard,nextCard,offset){
+    curCard.style.transition='none';
+    curCard.style.transform=`translateX(${offset}px)`;
+    if(nextCard){
+      nextCard.style.transition='none';
+      nextCard.style.opacity=Math.min(1,Math.abs(offset)/trackWidth());
+      nextCard.style.transform=`translateX(${offset>0?offset-trackWidth():offset+trackWidth()}px)`;
+      nextCard.style.filter='blur(0)';
+      nextCard.style.pointerEvents='none';
+    }
+  }
+  function clearDrag(curCard,nextCard){
+    curCard.style.transition='';curCard.style.transform='';
+    if(nextCard){nextCard.style.transition='';nextCard.style.transform='';nextCard.style.opacity='';nextCard.style.filter='';nextCard.style.pointerEvents=''}
+  }
+  track.addEventListener('touchstart',e=>{
+    startX=e.touches[0].clientX;startY=e.touches[0].clientY;dragging=true;dx=0;axisLocked=null;
+    clearInterval(timer);
+  },{passive:true});
+  track.addEventListener('touchmove',e=>{
+    if(!dragging)return;
+    const mx=e.touches[0].clientX-startX,my=e.touches[0].clientY-startY;
+    if(axisLocked===null)axisLocked=Math.abs(mx)>Math.abs(my)?'x':'y';
+    if(axisLocked!=='x')return;
+    dx=mx;
+    const peekIdx=(current+(dx<0?1:-1)+cards.length)%cards.length;
+    setDrag(cards[current],cards[peekIdx],dx);
+  },{passive:true});
+  track.addEventListener('touchend',()=>{
     if(!dragging)return;
     dragging=false;
-    const dx=e.changedTouches[0].clientX-startX,dy=e.changedTouches[0].clientY-startY;
-    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){
+    const peekIdx=(current+(dx<0?1:-1)+cards.length)%cards.length;
+    clearDrag(cards[current],cards[peekIdx]);
+    if(axisLocked==='x'&&Math.abs(dx)>40){
       go(current+(dx<0?1:-1));
-      restart();
     }
+    dx=0;axisLocked=null;
+    restart();
   },{passive:true});
   dotEls.forEach((d,i)=>d.addEventListener('click',()=>{go(i);restart()}));
 }
@@ -1391,8 +1419,8 @@ function initSluzby(portfolio){
           </div>
         `).join('')}
         <div class="sluzby-close">
-          <p class="sluzby-price-note"><span class="ico-pin"></span><span>Cena sa líši podľa pobočky. <u>Zistite ju priamo v najbližšom salóne Klier</u> — stačí kliknúť nižšie.</span></p>
-          <a class="sluzby-panel-cta" href="#pobocky">Nájsť pobočku</a>
+          <p class="sluzby-price-note"><span class="ico-pin"></span><span>Cena sa líši podľa kaderníctva. <u>Zistite ju priamo v najbližšom salóne Klier</u> — stačí kliknúť nižšie.</span></p>
+          <a class="sluzby-panel-cta" href="#pobocky">Nájsť kaderníctvo</a>
         </div>
       </div>
     `;
@@ -1418,7 +1446,7 @@ function initPobocky(branches){
         <div>
           <b>${name}</b>
           <span class="pb-addr">${addr}</span>
-          ${hours?`<span class="pb-hours"><span class="ico-clock"></span><span class="pb-hours-lines">${hours.split(',').map(h=>h.trim()).join('<br>')}</span></span>`:''}
+          ${hours?`<span class="pb-hours"><span class="ico-clock"></span><span class="pb-hours-lines">${hours.split(',').map(h=>{const h2=h.trim();const i=h2.lastIndexOf(' ');return i<0?`<span class="pb-hours-row"><span>${h2}</span></span>`:`<span class="pb-hours-row"><span>${h2.slice(0,i)}</span><span>${h2.slice(i+1)}</span></span>`}).join('')}</span></span>`:''}
         </div>
         ${phone?`<a class="pobocky-call" href="tel:${phone}"><span class="ico-arrow"></span>Zavolať</a>`:`<span class="pobocky-noPhone">Tel. čoskoro</span>`}
       </div>
