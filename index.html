@@ -595,6 +595,16 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .sluzby-svc b .amp{font-family:"Archivo Narrow",sans-serif;font-style:italic;font-weight:500;color:var(--magenta);padding:0 1px}
 .sluzby-svc > span{font-family:"Archivo Narrow",sans-serif;font-size:16px;color:var(--muted);display:block;margin-top:3px}
 .sluzby-svc span .dot-sep{color:var(--magenta);font-weight:700}
+@media(max-width:699px){
+  .sluzby-cards{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;gap:14px;
+    margin:0 calc(-1 * var(--pad)) 24px;padding:0 var(--pad);max-width:none}
+  .sluzby-cards::-webkit-scrollbar{display:none}
+  .sluzby-card-btn{flex:0 0 78%;scroll-snap-align:start;aspect-ratio:3/4.4;border-radius:22px}
+  .sluzby-card-btn b{font-size:24px;padding:0 10px 20px}
+  .sluzby-svc{padding:20px 0}
+  .sluzby-svc b{font-size:21px}
+  .sluzby-svc > span{font-size:17.5px;margin-top:5px}
+}
 .sluzby-close{margin-top:22px;padding:18px 20px;border-radius:16px;background:rgba(194,62,143,.1);border:1px solid rgba(194,62,143,.3);display:flex;flex-direction:column;gap:14px}
 .sluzby-price-note{display:flex;align-items:flex-start;gap:10px;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:17px;line-height:1.45;color:#fff;margin:0;max-width:40ch}
 .sluzby-price-note .ico-pin{width:17px;height:17px;flex:0 0 auto;margin-top:2px;color:var(--magenta)}
