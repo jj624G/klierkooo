@@ -353,6 +353,9 @@ nav a:hover{color:var(--magenta)}
 .akcie-card{background:#0d0b0c}
 .akcie-card img,.akcie-card picture{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;display:block}
 .akcie-card picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;display:block}
+@media(min-width:700px){
+  .akcie-card img,.akcie-card picture,.akcie-card picture img{object-position:center center}
+}
 .akcie-card::after{content:"";position:absolute;inset:0;z-index:0;
   background:linear-gradient(180deg,rgba(10,8,9,.55) 0%,rgba(10,8,9,0) 20%,rgba(10,8,9,0) 55%,rgba(10,8,9,.92) 100%)}
 .akcie-foot{position:absolute;left:var(--pad);right:var(--pad);bottom:calc(env(safe-area-inset-bottom,0px) + 70px);z-index:1;
