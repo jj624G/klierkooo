@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Klier — kaderníctvo, ktoré je umenie</title>
-<meta name="description" content="Klier — 26 rokov, 22 kaderníctiev po celom Slovensku. Každá návšteva je malé umelecké dielo. Nájdite svoje kaderníctvo, objavte aktuálne akcie a rezervujte termín.">
+<meta name="description" content="Klier — 26 rokov, 22 kaderníctiev po celom Slovensku. Každá návšteva je malé umelecké dielo. Pozrite si cenník, nájdite svoje kaderníctvo a zavolajte na presnú cenu.">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -18,7 +18,39 @@
 <meta name="twitter:description" content="26 rokov, 22 kaderníctiev po celom Slovensku. Každá návšteva je malé umelecké dielo.">
 <meta name="twitter:image" content="img/hero-storefront.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300..700;1,300..700&family=Bodoni+Moda:ital,wght@0,600..800;1,400..500&family=Inter:wght@300..700&family=Space+Mono:wght@400;700&family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Archivo:wght@700..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;1,400&family=Bodoni+Moda:wght@600;700&family=Inter:wght@300..700&family=Space+Mono:wght@400;700&family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Archivo:wght@700..900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Aký je cenník Klier?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Klier nemá jeden jednotný cenník. Cena strihu, farbenia aj melíru sa líši podľa konkrétnej pobočky, dĺžky vlasov a zvolenej služby. Pre presnú aktuálnu cenu zavolajte priamo na vybrané kaderníctvo Klier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Koľko stojí strih v Klier?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cena strihu v Klier závisí od pobočky a dĺžky vlasov. Presnú cenu vám povedia priamo na telefóne na vašej vybranej pobočke Klier."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Koľko stoja Klier ceny za farbenie alebo melír?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ceny farbenia a melíru v Klier sa líšia podľa pobočky a rozsahu služby. Pre presnú cenu kontaktujte telefonicky konkrétne kaderníctvo Klier vo vašom meste."
+      }
+    }
+  ]
+}
+</script>
 <style>
 :root{
   --ink:#f5f1ea;
@@ -60,7 +92,7 @@ body{color:var(--ink);font-family:"Inter",-apple-system,system-ui,sans-serif;lin
 @keyframes loadingReveal{0%{opacity:0;transform:scale(1.22)}100%{opacity:1;transform:scale(1)}}
 @keyframes shineSweep{0%{opacity:0;background-position:-60% 0}25%{opacity:1}70%{opacity:1}100%{opacity:0;background-position:160% 0}}
 @media (prefers-reduced-motion:reduce){.loading-logo{animation:none;opacity:1}.loading-logo-shine{display:none}}
-#portfolio,#banner,#akcie,#blog,#rezervacia,#preco,#sluzby,#pobocky,#join{scroll-margin-top:94px}
+#portfolio,#banner,#akcie,#blog,#rezervacia,#preco,#sluzby,#cennik,#pobocky,#join{scroll-margin-top:94px}
 header{position:fixed;top:14px;left:12px;right:12px;z-index:50;padding:14px 22px;display:flex;align-items:center;justify-content:flex-start;gap:18px;
   background:linear-gradient(180deg,rgba(255,255,255,.12) 0%,rgba(40,34,38,0) 14%,rgba(40,34,38,0) 100%);
   backdrop-filter:blur(10px) saturate(200%);-webkit-backdrop-filter:blur(10px) saturate(200%);
@@ -128,7 +160,7 @@ header.scrolled{padding-top:9px;padding-bottom:9px}
 .header-quicklinks{display:none;align-self:flex-end;padding-bottom:4px}
 header nav{display:flex;gap:32px;margin-left:32px}
 header nav a,header .logo,header .btn-pill{text-shadow:0 1px 8px rgba(0,0,0,.6)}
-header nav a{color:rgba(245,241,234,.92);text-decoration:none;font-size:17px;font-weight:600;letter-spacing:.02em;transition:color .2s ease}
+header nav a{color:rgba(245,241,234,.92);text-decoration:none;font-size:17px;font-weight:600;letter-spacing:.02em;transition:color .2s ease;white-space:nowrap}
 header nav a:hover{color:var(--magenta)}
 header .logo{flex:0 0 auto}
 header .btn-pill{flex:0 0 auto}
@@ -283,12 +315,12 @@ nav{display:none;gap:32px;font-size:16.5px}
 @media(min-width:860px){nav{display:flex}}
 @media(min-width:1100px){
   header{justify-content:flex-start;padding:16px 34px}
-  header nav{gap:68px;margin-left:220px;font-size:19.5px}
+  header nav{gap:68px;margin-left:48px;font-size:19.5px}
   header nav a{font-size:19.5px}
   .header-social{margin-left:24px}
   .header-right{margin-left:auto}
 }
-nav a{color:rgba(255,255,255,.85);text-decoration:none;transition:color .2s}
+nav a{color:rgba(255,255,255,.85);text-decoration:none;transition:color .2s;white-space:nowrap}
 nav a:hover{color:var(--magenta)}
 
 .btn-pill{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:var(--r-pill);
@@ -551,9 +583,24 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .blog-row:hover .blog-row-arrow{opacity:1;transform:none}
 
 .sluzby,.pobocky,.blog{position:relative;padding:16px var(--pad) 64px;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;
-  background:radial-gradient(130% 90% at 15% 0%,rgba(88,115,214,.16) 0%,rgba(88,115,214,0) 45%),var(--bg)}
+  background:var(--bg)}
 .blog-grid{display:flex;flex-direction:column;margin-top:36px}
-.join{position:relative;background:var(--bg);border-top:1px solid var(--line)}
+.join{position:relative;background:var(--bg);border-top:1px solid var(--line);padding:56px var(--pad)}
+.join-career{max-width:1280px;margin:0 auto}
+.join-career-sub{font-family:"Fraunces",serif;font-style:italic;font-size:19px;color:var(--muted);margin:10px 0 0}
+.join-benefits-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:32px 0 0}
+.join-benefit{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:var(--r-md);padding:20px 22px}
+.join-benefit b{display:block;font-family:"Archivo",sans-serif;font-weight:800;font-size:18px;color:#fff;margin-bottom:8px}
+.join-benefit span{font-family:"Archivo Narrow",sans-serif;font-size:15px;line-height:1.5;color:var(--muted)}
+.join-offer-h3{font-family:"Archivo",sans-serif;font-weight:800;font-size:22px;color:#fff;margin:40px 0 16px}
+.join-offer-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 24px;margin:0 0 36px;padding:0;list-style:none}
+.join-offer-list li{font-family:"Archivo Narrow",sans-serif;font-size:16px;color:var(--muted);padding-left:22px;position:relative}
+.join-offer-list li::before{content:'';position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--magenta)}
+.join-contacts{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:760px}
+.join-contact-card{background:rgba(194,62,143,.1);border:1px solid rgba(194,62,143,.3);border-radius:var(--r-md);padding:18px 20px}
+.join-contact-card b{display:block;font-family:"Archivo",sans-serif;font-weight:800;font-size:15px;color:#fff;margin-bottom:6px}
+.join-contact-card a{font-family:"Archivo Narrow",sans-serif;font-size:15.5px;color:var(--magenta);text-decoration:underline;text-decoration-color:rgba(194,62,143,.5);text-underline-offset:3px}
+@media(max-width:860px){.join-benefits-grid{grid-template-columns:1fr}.join-offer-list{grid-template-columns:1fr}.join-contacts{grid-template-columns:1fr}}
 .join-banner-img{display:block;width:100%;height:auto}
 .join-inner{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px var(--pad)}
 .join-email{font-family:"Archivo Narrow",sans-serif;font-weight:600;font-size:14.5px;color:var(--muted);
@@ -581,6 +628,17 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .fee-note-body b{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:18px;line-height:1.4;color:#fff}
 .fee-note-sub{font-family:"Archivo Narrow",sans-serif;font-weight:400;font-size:14.5px;line-height:1.45;color:rgba(245,241,234,.6)}
 .fee-note-body u{text-decoration-color:var(--magenta);text-decoration-thickness:2px;text-underline-offset:3px}
+.fee-note-sub a{color:var(--ink);font-weight:700;text-decoration-color:var(--magenta);text-decoration-thickness:2px;text-underline-offset:3px}
+.cennik-note{padding:0;max-width:1280px;margin:32px auto 0;width:100%}
+.cennik-eyebrow{display:inline-flex;font-family:"Space Mono",monospace;font-size:13px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--magenta);margin-bottom:14px;padding:5px 14px;border-radius:var(--r-pill);background:rgba(194,62,143,.14);border:1px solid rgba(194,62,143,.4)}
+.cennik-fee-note{max-width:60ch;position:relative;background:linear-gradient(135deg,rgba(194,62,143,.2),rgba(88,115,214,.1));
+  border:1.5px solid transparent;background-clip:padding-box;box-shadow:0 0 0 1px rgba(194,62,143,.35),var(--shadow-md)}
+.cennik-fee-note .fee-note-body b{font-size:22px;line-height:1.35}
+.cennik-fee-note .fee-note-sub{font-size:16.5px;line-height:1.5;margin-bottom:4px}
+.cennik-pin-badge{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;flex:0 0 auto;border-radius:50%;background:var(--magenta);margin-top:0}
+.cennik-pin-badge .ico-pin{width:18px;height:18px;color:#fff}
+.cennik-cta{align-self:flex-start;margin-top:6px}
 .sluzby-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 22px;max-width:1280px}
 .sluzby-card-btn{position:relative;display:flex;align-items:flex-end;justify-content:center;
   aspect-ratio:3/4;padding:0;border-radius:18px;border:1.5px solid var(--line);background:#1a1518;
@@ -589,11 +647,14 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .sluzby-card-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.82) 100%)}
 .sluzby-card-btn b{position:relative;z-index:1;font-family:"Archivo",sans-serif;font-weight:800;font-size:18px;padding:0 6px 14px;text-align:center}
 .sluzby-card-btn.on img{transform:scale(1.06)}
+.sluzby-card-btn:focus,.sluzby-card-btn:focus-visible,.sluzby-card-btn.on,.sluzby-card-btn:active{outline:none;box-shadow:none}
 .sluzby-panel{max-height:0;overflow:hidden;transition:max-height .35s cubic-bezier(.16,1,.3,1)}
 .sluzby-panel-in{padding-bottom:8px}
-.sluzby-svc{padding:14px 0;border-top:1px solid var(--line)}
+.sluzby-svc{padding:14px 0;border-top:1px solid var(--line);transition:padding-left .25s ease,border-color .25s ease}
 .sluzby-svc:first-child{border-top:none;padding-top:0}
-.sluzby-svc b{font-family:"Archivo",sans-serif;font-weight:800;font-size:18px;color:#fff;display:block}
+.sluzby-svc:hover,.sluzby-svc:active{padding-left:12px;border-color:rgba(194,62,143,.45)}
+.sluzby-svc:hover b,.sluzby-svc:active b{color:var(--magenta)}
+.sluzby-svc b{font-family:"Archivo",sans-serif;font-weight:800;font-size:18px;color:#fff;display:block;transition:color .25s ease}
 .sluzby-svc b em{font-style:normal;color:inherit}
 .sluzby-svc b .amp{font-family:"Archivo Narrow",sans-serif;font-style:italic;font-weight:500;color:var(--magenta);padding:0 1px}
 .sluzby-svc > span{font-family:"Archivo Narrow",sans-serif;font-size:16px;color:var(--muted);display:block;margin-top:3px}
@@ -608,7 +669,7 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   .sluzby-svc b{font-size:21px}
   .sluzby-svc > span{font-size:17.5px;margin-top:5px}
 }
-.sluzby-close{margin-top:22px;padding:18px 20px;border-radius:16px;background:rgba(194,62,143,.1);border:1px solid rgba(194,62,143,.3);display:flex;flex-direction:column;gap:14px}
+.sluzby-close{margin-top:22px;padding:0;display:flex;flex-direction:column;gap:14px}
 .sluzby-price-note{display:flex;align-items:flex-start;gap:14px;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:17px;line-height:1.45;color:#fff;
   margin:0;max-width:48ch;padding:20px 22px;background:rgba(194,62,143,.14);border:1px solid rgba(194,62,143,.35);border-radius:16px}
 .sluzby-price-note .ico-pin{width:20px;height:20px;flex:0 0 auto;margin-top:2px;color:var(--magenta)}
@@ -620,7 +681,8 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;max-width:1280px;margin:0 auto}
 .chips button{font-family:"Space Mono",monospace;font-size:16px;letter-spacing:.05em;text-transform:uppercase;min-height:48px;padding:12px 22px;border-radius:var(--r-pill);border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;transition:all .2s ease}
 .chips button:hover{border-color:#fff;color:#fff}
-.chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink);box-shadow:none}
+.chips button:focus,.chips button:focus-visible{outline:none;box-shadow:none}
 #qCity{display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;
   margin:0 calc(-1 * var(--pad)) 28px;padding:4px var(--pad) 10px;gap:9px;max-width:none;
   -ms-overflow-style:none;scrollbar-width:none}
@@ -637,8 +699,10 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 .pobocky-row .pb-hours .ico-clock{width:14px;height:14px;flex:0 0 auto;margin-top:5px}
 .pobocky-row .pb-hours-lines{display:flex;flex-direction:column}
 .pobocky-row .pb-hours-row{display:flex;gap:8px;white-space:nowrap}
-.pobocky-row .pb-hours-row>span:first-child{flex:0 0 64px;font-variant-numeric:tabular-nums}
-.pobocky-row .pb-hours-row>span:last-child{font-variant-numeric:tabular-nums;color:rgba(245,241,234,.72);white-space:nowrap}
+.pobocky-row .pb-days{flex:0 0 64px;font-variant-numeric:tabular-nums}
+.pobocky-row .pb-time{display:flex;align-items:baseline;font-variant-numeric:tabular-nums;color:rgba(245,241,234,.72);white-space:nowrap}
+.pobocky-row .pb-time .pb-h{display:inline-block;min-width:1.5em;text-align:right}
+.pobocky-row .pb-time .pb-dash{display:inline-block;width:1em;text-align:center}
 .pobocky-call{flex:0 0 auto;display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:13px 22px;border-radius:999px;
   background:var(--magenta);color:#fff;text-decoration:none;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:17px;white-space:nowrap;transition:transform .2s ease}
 .pobocky-call:active{transform:scale(.95)}
@@ -741,8 +805,8 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
     <a href="#" target="_blank" rel="noopener" aria-label="TikTok"><span class="ico-tiktok"></span></a>
     <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><span class="ico-facebook"></span></a>
   </div>
-  <div class="header-quicklinks"><a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a><a href="#sluzby">Služby</a><a href="#pobocky">Kaderníctva</a><a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a></div>
-  <nav><a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a><a href="#sluzby">Služby</a><a href="#pobocky">Kaderníctva</a><a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a></nav>
+  <div class="header-quicklinks"><a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a><a href="#sluzby">Služby</a><a href="#cennik">Cenník</a><a href="#pobocky">Kaderníctva</a><a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a><a href="#join">Kariéra</a></div>
+  <nav><a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a><a href="#sluzby">Služby</a><a href="#cennik">Cenník</a><a href="#pobocky">Kaderníctva</a><a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a><a href="#join">Kariéra</a></nav>
   <div class="header-right">
     <button class="bell-toggle" id="bellToggle" aria-label="Akcie a novinky"><span class="ico-bell"></span><span class="bell-dot"></span></button>
     <button class="search-toggle" id="searchToggle" aria-label="Hľadať"><span class="ico-search"></span><span class="ico-close"></span></button>
@@ -771,8 +835,10 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   <a href="#hero">Úvod</a>
   <a href="#akcie">Akcie<span class="nav-new-dot" data-new="akcie"></span></a>
   <a href="#sluzby">Služby</a>
+  <a href="#cennik">Cenník</a>
   <a href="#pobocky">Kaderníctva</a>
   <a href="#blog">Blog<span class="nav-new-dot" data-new="blog"></span></a>
+  <a href="#join">Práca v Klieri</a>
   <a href="#footer">Kontakt</a>
 </div>
 
@@ -780,13 +846,15 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   <button data-target="hero" aria-label="Úvod"><span class="sn-label">Úvod</span></button>
   <button data-target="akcie" aria-label="Akcie"><span class="sn-label">Akcie</span></button>
   <button data-target="sluzby" aria-label="Služby"><span class="sn-label">Služby</span></button>
+  <button data-target="cennik" aria-label="Cenník"><span class="sn-label">Cenník</span></button>
   <button data-target="pobocky" aria-label="Kaderníctva"><span class="sn-label">Kaderníctva</span></button>
   <button data-target="blog" aria-label="Blog"><span class="sn-label">Blog</span></button>
+  <button data-target="join" aria-label="Práca v Klieri"><span class="sn-label">Práca v Klieri</span></button>
   <button data-target="footer" aria-label="Kontakt"><span class="sn-label">Kontakt</span></button>
 </nav>
 
 <section class="hero" id="hero">
-  <video id="heroV" src="video/craft-cut-4k.mp4" autoplay muted loop playsinline preload="auto"></video>
+  <video id="heroV" src="video/craft-cut-4k.mp4" autoplay muted loop playsinline preload="metadata"></video>
   <div class="scrim"></div>
   <div class="hero-inner">
     <div class="statement cut-reveal" id="heroH1">
@@ -812,28 +880,28 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
       </div>
     </div>
     <div class="akcie-card" data-i="1">
-      <picture><source media="(min-width:700px)" srcset="img-16x9/redken-stromcek-16x9.jpg"><img src="img/redken-stromcek.jpg" alt="Redken"></picture>
+      <picture><source media="(min-width:700px)" srcset="img-16x9/redken-stromcek-16x9.jpg"><img src="img/redken-stromcek.jpg" alt="Redken" loading="lazy"></picture>
       <div class="akcie-foot">
         <div class="akcie-label">Redken</div>
         <p class="akcie-desc">Profesionálna starostlivosť, <em>čo cítiť po prvom umytí</em></p>
       </div>
     </div>
     <div class="akcie-card" data-i="2">
-      <picture><source media="(min-width:700px)" srcset="img-16x9/kerastase-sneh-16x9.jpg"><img src="img/kerastase-sneh.jpg" alt="Kérastase"></picture>
+      <picture><source media="(min-width:700px)" srcset="img-16x9/kerastase-sneh-16x9.jpg"><img src="img/kerastase-sneh.jpg" alt="Kérastase" loading="lazy"></picture>
       <div class="akcie-foot">
         <div class="akcie-label">Kérastase</div>
         <p class="akcie-desc">Luxusný rituál, nie len produkt — <em>regenerácia, akú vaše vlasy ešte nezažili</em></p>
       </div>
     </div>
     <div class="akcie-card" data-i="3">
-      <picture><source media="(min-width:700px)" srcset="img-16x9/abc-krb-16x9.jpg"><img src="img/abc-krb.jpg" alt="Authentic Beauty Concept"></picture>
+      <picture><source media="(min-width:700px)" srcset="img-16x9/abc-krb-16x9.jpg"><img src="img/abc-krb.jpg" alt="Authentic Beauty Concept" loading="lazy"></picture>
       <div class="akcie-foot">
         <div class="akcie-label">ABC</div>
         <p class="akcie-desc">Čistá receptúra, žiadne kompromisy — <em>presne také, aké majú byť vianočné darčeky</em></p>
       </div>
     </div>
     <div class="akcie-card" data-i="4">
-      <picture><source media="(min-width:700px)" srcset="img-16x9/metal-detox-16x9.jpg"><img src="img/metal-detox.jpg" alt="Metal Detox"></picture>
+      <picture><source media="(min-width:700px)" srcset="img-16x9/metal-detox-16x9.jpg"><img src="img/metal-detox.jpg" alt="Metal Detox" loading="lazy"></picture>
       <div class="akcie-foot">
         <div class="akcie-label">Metal Detox</div>
         <p class="akcie-desc">Ošetrenie <em>zdarma</em> ku každému strihu</p>
@@ -849,6 +917,18 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
   </div>
   <div class="sluzby-cards" id="sluzbyCards"></div>
   <div class="sluzby-panel" id="sluzbyPanel"></div>
+
+  <div class="cennik-note" id="cennik">
+    <span class="cennik-eyebrow">Klier cenník</span>
+    <div class="pobocky-fee-note cennik-fee-note">
+      <span class="cennik-pin-badge"><span class="ico-pin"></span></span>
+      <span class="fee-note-body">
+        <b>Cena sa líši podľa pobočky, dĺžky vlasov aj zvolenej služby.</b>
+        <span class="fee-note-sub">Nižšie si vyberte svoju pobočku Klier a zavolajte priamo tam — na telefóne vám hneď povedia presnú cenu podľa toho, čo potrebujete.</span>
+        <a href="#pobocky" class="btn-pill cennik-cta">Nájsť pobočku a zavolať</a>
+      </span>
+    </div>
+  </div>
 </section>
 
 <section class="pobocky" id="pobocky">
@@ -874,10 +954,46 @@ a:hover .ico-arrow,button:hover .ico-arrow{transform:translateX(4px)}
 </section>
 
 <section class="join" id="join">
-  <img class="join-banner-img" src="img/kariera-banner.jpg?v=3" alt="Miesto, kde kaderníci zostávajú roky — kariéra v Klieri">
-  <div class="join-inner">
-    <a class="join-cta" href="mailto:info@klier.sk"><span class="ico-mail"></span>Napísať email</a>
-    <a class="join-email" href="mailto:info@klier.sk">info@klier.sk</a>
+  <div class="join-career">
+    <span class="cennik-eyebrow">Kariéra v Klieri</span>
+    <h2 class="sluzby-h2"><span class="sluzby-h2-light">Chceš byť aj ty</span> <em>súčasťou nášho teamu?</em></h2>
+    <p class="join-career-sub">Miesto, kde kaderníci zostávajú roky.</p>
+
+    <div class="join-benefits-grid">
+      <div class="join-benefit">
+        <b>Stabilný príjem</b>
+        <span>Pravidelná mzda na účet, odvody v poriadku a sprepitné celé pre teba.</span>
+      </div>
+      <div class="join-benefit">
+        <b>Sociálne istoty</b>
+        <span>Zdravotné a sociálne odvody, dovolenka, rodinná atmosféra v silnom tíme.</span>
+      </div>
+      <div class="join-benefit">
+        <b>Profesionálne školenia</b>
+        <span>Zahraničné stáže, pravidelné školenia aj produkty a vybavenie zadarmo.</span>
+      </div>
+    </div>
+
+    <h3 class="join-offer-h3">Čo všetko ponúkame</h3>
+    <ul class="join-offer-list">
+      <li>Pravidelná mzda + sprepitné celé pre teba</li>
+      <li>Motivačné bonusy a teambuildingy</li>
+      <li>Zahraničné stáže a školenia</li>
+      <li>Príspevky na obedy a dovolenky</li>
+      <li>TPP, skrátený úväzok aj brigáda</li>
+      <li>Vybavenie a produkty zadarmo</li>
+    </ul>
+
+    <div class="join-contacts">
+      <div class="join-contact-card">
+        <b>Bratislava a okolie</b>
+        <a href="mailto:ivana.michalkova@klier.sk">ivana.michalkova@klier.sk</a>
+      </div>
+      <div class="join-contact-card">
+        <b>Celé Slovensko</b>
+        <a href="mailto:katarina.pucekova@klier.sk">katarina.pucekova@klier.sk</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1299,7 +1415,7 @@ function initCookieBar(){
   const bar=document.getElementById('cookieBar');
   const KEY='klier_cookie_consent';
   if(!localStorage.getItem(KEY)){
-    setTimeout(()=>bar.classList.add('show'),1200);
+    setTimeout(()=>bar.classList.add('show'),2200);
   }else{
     window.dispatchEvent(new CustomEvent('klierCookieConsent'));
   }
@@ -1321,7 +1437,7 @@ function initNewsletter(){
   function close(){overlay.classList.remove('on');try{localStorage.setItem(KEY,'1')}catch(e){}}
   function maybeShow(){
     if(!localStorage.getItem(KEY)){
-      setTimeout(()=>overlay.classList.add('on'),1500);
+      setTimeout(()=>overlay.classList.add('on'),6500);
     }
   }
   if(localStorage.getItem('klier_cookie_consent')){
@@ -1461,7 +1577,13 @@ function initPobocky(branches){
         <div>
           <b>${name}</b>
           <span class="pb-addr">${addr}</span>
-          ${hours?`<span class="pb-hours"><span class="ico-clock"></span><span class="pb-hours-lines">${hours.split(',').map(h=>{const h2=h.trim();const i=h2.lastIndexOf(' ');return i<0?`<span class="pb-hours-row"><span>${h2}</span></span>`:`<span class="pb-hours-row"><span>${h2.slice(0,i)}</span><span>${h2.slice(i+1)}</span></span>`}).join('')}</span></span>`:''}
+          ${hours?`<span class="pb-hours"><span class="ico-clock"></span><span class="pb-hours-lines">${hours.split(',').map(h=>{
+            const h2=h.trim();const i=h2.lastIndexOf(' ');
+            if(i<0)return `<span class="pb-hours-row"><span class="pb-days">${h2}</span></span>`;
+            const days=h2.slice(0,i),time=h2.slice(i+1),di=time.indexOf('–');
+            if(di<0)return `<span class="pb-hours-row"><span class="pb-days">${days}</span><span class="pb-time">${time}</span></span>`;
+            return `<span class="pb-hours-row"><span class="pb-days">${days}</span><span class="pb-time"><span class="pb-h">${time.slice(0,di)}</span><span class="pb-dash">–</span><span class="pb-h">${time.slice(di+1)}</span></span></span>`;
+          }).join('')}</span></span>`:''}
         </div>
         ${phone?`<a class="pobocky-call" href="tel:${phone}"><span class="ico-arrow"></span>Zavolať</a>`:`<span class="pobocky-noPhone">Tel. čoskoro</span>`}
       </div>
@@ -1539,12 +1661,54 @@ initCutReveal();
 // initStatSlider(); // #preco section removed, rebuilding sliders one by one
 // initPrecoVideo(); // #preco section removed, rebuilding sliders one by one
 
+function injectBranchSchema(branches){
+  const dayMap={'Po':'Mo','Ut':'Tu','St':'We','Št':'Th','Pia':'Fr','Pi':'Fr','So':'Sa','Ne':'Su'};
+  function dayToSchema(d){return dayMap[d]||d}
+  function daysToSchema(days){
+    const di=days.indexOf('–');
+    if(di<0)return dayToSchema(days);
+    return dayToSchema(days.slice(0,di))+'-'+dayToSchema(days.slice(di+1));
+  }
+  function hoursToSchema(hoursStr){
+    if(!hoursStr)return [];
+    return hoursStr.split(',').map(h=>{
+      const h2=h.trim();const i=h2.lastIndexOf(' ');
+      if(i<0)return null;
+      const days=h2.slice(0,i),time=h2.slice(i+1),di=time.indexOf('–');
+      if(di<0)return null;
+      const start=time.slice(0,di).trim().padStart(2,'0')+':00';
+      const end=time.slice(di+1).trim().padStart(2,'0')+':00';
+      return daysToSchema(days)+' '+start+'-'+end;
+    }).filter(Boolean);
+  }
+  const entries=[];
+  Object.keys(branches||{}).forEach(city=>{
+    (branches[city]||[]).forEach(([name,addr,phone,hours])=>{
+      const entry={
+        "@context":"https://schema.org",
+        "@type":"HairSalon",
+        "name":`Klier — ${name}`,
+        "address":{"@type":"PostalAddress","streetAddress":addr,"addressLocality":city,"addressCountry":"SK"},
+        "openingHours":hoursToSchema(hours),
+        "parentOrganization":{"@type":"Organization","name":"Klier","url":"https://www.klier.sk"}
+      };
+      if(phone)entry.telephone=phone;
+      entries.push(entry);
+    });
+  });
+  const script=document.createElement('script');
+  script.type='application/ld+json';
+  script.textContent=JSON.stringify(entries);
+  document.head.appendChild(script);
+}
+
 fetch('content.json').then(r=>r.json()).then(CONTENT=>{
   // renderBanner(CONTENT.akcie); // #banner section removed, rebuilding sliders one by one
   // initBannerSlider(); // #banner section removed, rebuilding sliders one by one
   renderBlog(CONTENT.blog);
   initSluzby(CONTENT.portfolio);
   initPobocky(CONTENT.branches);
+  injectBranchSchema(CONTENT.branches);
   buildSearchIndex(CONTENT);
 }).catch(err=>{
   console.error('Nepodarilo sa načítať content.json — appka musí bežať cez lokálny alebo ostrý server (http), nie priamym otvorením súboru (file://).',err);

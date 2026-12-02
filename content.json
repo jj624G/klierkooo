@@ -8,9 +8,9 @@
   "portfolio": {
     "damy": [
       { "img": "img/svc-strih.jpg", "title": "Strih &amp; <em>styling</em>", "desc": "Umývanie, strih, fúkaná, styling." },
-      { "img": "img/svc-farbenie.jpg", "title": "<em>Farbenie</em>", "desc": "Celých vlasov aj odrastov." },
+      { "img": "img/svc-farbenie.jpg", "title": "Farbenie &amp; <em>tónovanie</em>", "desc": "Celých vlasov, odrastov aj tónovanie." },
       { "img": "img/svc-melir.jpg", "title": "<em>Melír</em>", "desc": "Základný · Balayage · Fólia." },
-      { "img": "img/svc-starostlivost.jpg", "title": "<em>Starostlivosť</em>", "desc": "Kérastase — vlasová regenerácia." }
+      { "img": "img/svc-starostlivost.jpg", "title": "<em>Starostlivosť</em>", "desc": "Vlasová regenerácia." }
     ],
     "pani": [
       { "img": "img/svc-pani1.jpg", "title": "Strih, sušenie &amp; <em>styling</em>", "desc": "Kompletný servis na jedno sedenie." },
@@ -73,7 +73,7 @@
     ],
     "Prešov": [
       ["NC Max", "Vihorlatská 2/A", "+421517700524", "Po–Ne 9–20"],
-      ["OC Novum", "Námestie legionárov 15267/1", "+421552858000", "Po–Ne 9–21"]
+      ["OC Novum", "Námestie legionárov 1", "+421552858000", "Po–Ne 9–21"]
     ],
     "Trenčín": [
       ["Supernova", "M. R. Štefánika", "+421327445908", "Po–Ne 9–20"],
@@ -81,7 +81,7 @@
     ],
     "Zvolen": [["Europa SC", "nám. SNP 63", "+421455370052", "Po–Ne 9–20"]],
     "Žilina": [
-      ["OC Dubeň", "ul. Vysokoškolákov 52", "+421415650001", "Po–Ne 8–20"],
+      ["OC Atrium Dubeň", "ul. Vysokoškolákov 52", "+421415650001", "Po–Ne 8–20"],
       ["Aupark Žilina", "Veľká okružná 59A", "+421413810556", "Po–Ne 9–20"]
     ]
   }
